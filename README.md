@@ -2,7 +2,7 @@
 
 🥷🏻I'm a Software Engineering student currently building my skills in web development and foundational computer science.
 
-🚀I currently began my journey to Front End Development learning HTML, CSS and React (Hey, don't judge my code just yet—we all had to start somewhere!) 😅
+🚀I currently began my journey to Front End Development learning HTML, CSS and React 
 
 ### 🛠️ Tools & Environments
 - **Code Editor:** VS Code
