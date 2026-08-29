@@ -2,7 +2,7 @@
 
 🥷🏻I'm a Software Engineering student currently building my skills in web development and foundational computer science.
 
-🚀I currently began my journey to Front End Development learning HTML, CSS and React 
+🚀I'm currently building my foundation in Front-End Development, starting with HTML and CSS and progressing toward JavaScript and React. 
 
 ### 🛠️ Tools & Environments
 - **Code Editor:** VS Code
@@ -18,7 +18,7 @@
 
 
 ### ⚡ Fun Facts About Me
-- 🎮 When I'm not writing HTML, you can find me exploring Liberty City in **GTA IV**.
+- 🎮 When I'm not writing HTML, you can find me exploring Roblox Studio.
 - 🛠️ Currently mastering VS Code, Git, and GitHub Desktop workflows.
 - 🎯 Goal for this semester: Build 5 complete front-end projects with React!
   
